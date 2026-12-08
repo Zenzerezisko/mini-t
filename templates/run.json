@@ -1,0 +1,87 @@
+{
+  "rubric_version": "3.0.0",
+  "eligible": true,
+  "tester_id": "",
+  "wallet": "",
+  "extension_version": "",
+  "browser": "",
+  "test_date": "",
+  "observations": {
+    "C01": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C02": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C03": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C04": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C05": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C06": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C07": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C08": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C09": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C12": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C13": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C14": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C15": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C10": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    },
+    "C11": {
+      "outcome": "unverified",
+      "rating": null,
+      "remark": ""
+    }
+  },
+  "wallet_specific_tests": {}
+}

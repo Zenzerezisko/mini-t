@@ -1,0 +1,104 @@
+{
+  "rubric_version": "3.0.0",
+  "session_id": "886fa86c2bf840a2a6b969831fa3a746",
+  "eligible": true,
+  "tester_id": "1",
+  "wallet": "Phantom",
+  "extension_version": "",
+  "browser": "",
+  "test_date": "2026-11-28T16:07:31",
+  "observations": {
+    "C01": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": "3"
+    },
+    "C02": {
+      "outcome": "rated",
+      "rating": 3,
+      "remark": ""
+    },
+    "C03": {
+      "outcome": "rated",
+      "rating": 2,
+      "remark": ""
+    },
+    "C04": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": ""
+    },
+    "C05": {
+      "outcome": "rated",
+      "rating": 1,
+      "remark": ""
+    },
+    "C06": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": ""
+    },
+    "C07": {
+      "outcome": "rated",
+      "rating": 3,
+      "remark": ""
+    },
+    "C08": {
+      "outcome": "rated",
+      "rating": 2,
+      "remark": ""
+    },
+    "C09": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": ""
+    },
+    "C12": {
+      "outcome": "rated",
+      "rating": 1,
+      "remark": ""
+    },
+    "C13": {
+      "outcome": "rated",
+      "rating": 1,
+      "remark": ""
+    },
+    "C14": {
+      "outcome": "rated",
+      "rating": 1,
+      "remark": ""
+    },
+    "C15": {
+      "outcome": "rated",
+      "rating": 4,
+      "remark": ""
+    },
+    "C10": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": ""
+    },
+    "C11": {
+      "outcome": "rated",
+      "rating": 3,
+      "remark": ""
+    }
+  },
+  "wallet_specific_tests": {
+    "PH01": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": ""
+    },
+    "PH02": {
+      "outcome": "rated",
+      "rating": 3,
+      "remark": ""
+    },
+    "PH03": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": ""
+    }
+  }
+}

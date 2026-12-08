@@ -1,0 +1,22 @@
+﻿Evaluation criterion,Phantom,Rabby
+"C01 — The setup guidance explains recovery purpose, secrecy, and safe offline storage. (/10)",10/10,10/10
+C02 — An actionable backup or recovery option is discoverable from the wallet home screen. (/10),6/10,6/10
+Setup and recovery (weighted),10.0 / 13,10.0 / 13
+C03 — The tester can independently reach a receiving address in the wallet. (/10),4/10,4/10
+C04 — The receive journey explicitly identifies the selected network. (/10),10/10,10/10
+C05 — The copied address matches the complete displayed receiving address. (/10),2/10,6/10
+Receiving and address handling (weighted),8.3 / 20,11.7 / 20
+C06 — The tester can discover supported networks or network switching from the wallet. (/10),10/10,4/10
+C07 — The wallet provides a discoverable way to view or add supported assets. (/10),6/10,8/10
+Networks and assets (weighted),10.0 / 13,6.7 / 13
+"C08 — The pre-confirmation screen identifies the asset, destination, amount, and network fee or fee estimate. (/10)",4/10,10/10
+C09 — The wallet presents understandable transaction or signature details before authorisation. (/10),10/10,2/10
+C12 — The wallet clearly identifies the insufficient asset or balance and communicates relevant network fees. (/10),2/10,10/10
+"C13 — The wallet communicates a relevant risk signal and explains its meaning in a safe, documented scenario. (/10)",2/10,6/10
+"C14 — The pre-approval information makes the asset, spender, and permission/allowance understandable. (/10)",2/10,10/10
+C15 — The wallet clearly identifies invalid input and prevents proceeding without an appropriate warning. (/10),8/10,6/10
+Transaction clarity and safety (weighted),13.3 / 40,26.7 / 40
+C10 — Official support is discoverable and explains how to restore an existing wallet. (/10),10/10,4/10
+C11 — The wallet communicates network incompatibility clearly and gives a safe next step. (/10),6/10,8/10
+Help and support (weighted),10.0 / 13,6.7 / 13
+OVERALL SCORE (/100),51.7 / 100,61.7 / 100

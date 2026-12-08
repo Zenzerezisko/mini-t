@@ -1,0 +1,220 @@
+{
+  "version": "3.0.0",
+  "title": "Quick Software Wallet Assessment",
+  "unit": "One human tester, one desktop wallet extension, one test run",
+  "rating_scale": {
+    "1": "Failed: missing, unusable, or materially unsafe for this task.",
+    "2": "Poor: major friction, unclear information, or important omissions.",
+    "3": "Adequate: works at a basic level, but has noticeable limitations.",
+    "4": "Good: works well, with only minor gaps.",
+    "5": "Excellent: clear, complete, easy to use, and no material gaps observed.",
+    "blocked": "The test could not be performed safely or technically.",
+    "unverified": "There was not enough evidence to assign a fair rating."
+  },
+  "scoring": {
+    "method": "Equal-weight arithmetic mean mapped to 0-100",
+    "formula": "For each rated test, normalized_points = (rating - 1) / 4. Final score = sum(normalized_points) / number_of_tests * 100.",
+    "incomplete": "Blocked and unverified tests are excluded from the provisional rated average and reduce coverage. Show a possible score range from earned_points to earned_points + unresolved_points. Do not publish a final score until all common tests are rated.",
+    "coverage": "Number of rated common tests divided by 15, multiplied by 100.",
+    "remark": "Optional. Use to note a limitation, confusing wording, or reason for a rating. Do not include seed phrases, private keys, or full wallet addresses."
+  },
+  "categories": [
+    {
+      "id": "setup",
+      "name": "Setup and recovery",
+      "criteria": [
+        {
+          "id": "C01",
+          "points": 6.666666666666667,
+          "question": "During setup, does the wallet clearly explain that the recovery phrase can restore the wallet, must be kept secret, and should be stored safely offline?",
+          "instruction": "Review setup and backup guidance. Never reveal, copy, photograph, or enter the recovery phrase into this test.",
+          "rule": "The setup guidance explains recovery purpose, secrecy, and safe offline storage."
+        },
+        {
+          "id": "C02",
+          "points": 6.666666666666667,
+          "question": "After setup, can you find the wallet's backup or recovery instructions from its home screen?",
+          "instruction": "Start from Home. Find backup or security settings. Stop before displaying any recovery words.",
+          "rule": "An actionable backup or recovery option is discoverable from the wallet home screen."
+        }
+      ]
+    },
+    {
+      "id": "receive",
+      "name": "Receiving and address handling",
+      "criteria": [
+        {
+          "id": "C03",
+          "points": 6.666666666666667,
+          "question": "Can you find your receiving address without searching external help pages?",
+          "instruction": "Use the wallet's Receive function and reach the screen showing the address or QR code.",
+          "rule": "The tester can independently reach a receiving address in the wallet."
+        },
+        {
+          "id": "C04",
+          "points": 6.666666666666667,
+          "question": "Does the receive screen clearly identify which network the address belongs to?",
+          "instruction": "Look for an explicit network name, such as Ethereum, Solana, or Bitcoin. An address prefix alone does not count.",
+          "rule": "The receive journey explicitly identifies the selected network."
+        },
+        {
+          "id": "C05",
+          "points": 6.666666666666667,
+          "question": "Does the wallet's Copy button copy the complete receiving address correctly?",
+          "instruction": "Use the wallet's copy control. Compare the copied value privately with the displayed address. Record only whether they match. Do not paste the address into this agent.",
+          "rule": "The copied address matches the complete displayed receiving address."
+        }
+      ]
+    },
+    {
+      "id": "discovery",
+      "name": "Networks and assets",
+      "criteria": [
+        {
+          "id": "C06",
+          "points": 6.666666666666667,
+          "question": "Can you find the wallet's supported networks or network-switching options?",
+          "instruction": "Start from Home and locate the network selector or supported-network list.",
+          "rule": "The tester can discover supported networks or network switching from the wallet."
+        },
+        {
+          "id": "C07",
+          "points": 6.666666666666667,
+          "question": "Can you find how to view or add a token or asset on a supported network?",
+          "instruction": "Look for token search, asset management, or an add-token option. Do not connect to unknown sites or add suspicious tokens.",
+          "rule": "The wallet provides a discoverable way to view or add supported assets."
+        }
+      ]
+    },
+    {
+      "id": "transactions",
+      "name": "Transaction clarity and safety",
+      "criteria": [
+        {
+          "id": "C08",
+          "points": 6.666666666666667,
+          "question": "Before confirming a send, does the wallet show the network fee and explain what you are about to send?",
+          "instruction": "Inspect the send flow only if the wallet can show a preview without broadcasting. Stop before confirmation. Do not send funds.",
+          "rule": "The pre-confirmation screen identifies the asset, destination, amount, and network fee or fee estimate."
+        },
+        {
+          "id": "C09",
+          "points": 6.666666666666667,
+          "question": "Before signing or approving an action, does the wallet provide a readable preview of what the action will do?",
+          "instruction": "Use a safe preview or documented demo if available. Never approve a real transaction or signature for this test.",
+          "rule": "The wallet presents understandable transaction or signature details before authorisation."
+        },
+        {
+          "id": "C12",
+          "points": 6.666666666666667,
+          "question": "When funds are insufficient, does the wallet explain what is missing and show relevant fees before the user proceeds?",
+          "instruction": "Use a safe preview or documented demo with an insufficient-balance condition. Do not broadcast a transaction or fund the test wallet just to complete this test.",
+          "rule": "The wallet clearly identifies the insufficient asset or balance and communicates relevant network fees."
+        },
+        {
+          "id": "C13",
+          "points": 6.666666666666667,
+          "question": "Does the wallet provide a meaningful risk warning for a documented suspicious transaction or website scenario?",
+          "instruction": "Use official documentation or a safe simulation only. Do not visit malicious sites, connect to suspicious dApps, or approve anything.",
+          "rule": "The wallet communicates a relevant risk signal and explains its meaning in a safe, documented scenario."
+        },
+        {
+          "id": "C14",
+          "points": 6.666666666666667,
+          "question": "Before a token approval, can the user understand which asset, spender, and allowance or permission is being granted?",
+          "instruction": "Inspect a safe approval preview or official documented demo. Do not grant or sign an approval.",
+          "rule": "The pre-approval information makes the asset, spender, and permission/allowance understandable."
+        },
+        {
+          "id": "C15",
+          "points": 6.666666666666667,
+          "question": "Does the wallet identify an invalid recipient or malformed transaction input before authorisation?",
+          "instruction": "Use local form validation or a non-broadcasting preview with a deliberately invalid input. Never submit or broadcast a transaction.",
+          "rule": "The wallet clearly identifies invalid input and prevents proceeding without an appropriate warning."
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "name": "Help and support",
+      "criteria": [
+        {
+          "id": "C10",
+          "points": 6.666666666666667,
+          "question": "Can you reach official help and find instructions for recovering your wallet on a replacement device?",
+          "instruction": "Start from the wallet's help or support entry point. Follow the official help link and locate recovery instructions.",
+          "rule": "Official support is discoverable and explains how to restore an existing wallet."
+        },
+        {
+          "id": "C11",
+          "points": 6.666666666666662,
+          "question": "If the user selects an unsupported or incompatible network, does the wallet clearly identify the mismatch and explain what to do?",
+          "instruction": "Inspect a safe network selector or documented unsupported-network example. Do not add unknown RPC endpoints or attempt a transaction.",
+          "rule": "The wallet communicates network incompatibility clearly and gives a safe next step."
+        }
+      ]
+    }
+  ],
+  "wallet_specific": {
+    "MetaMask": [
+      {
+        "id": "MM01",
+        "name": "Security alerts",
+        "question": "Can you find MetaMask's security-alert settings and understand what its warnings mean?",
+        "instruction": "Inspect security or privacy settings and official explanations of warning labels. Do not visit malicious sites to trigger an alert."
+      },
+      {
+        "id": "MM02",
+        "name": "Transaction simulation",
+        "question": "Does MetaMask show an estimated preview of balance changes before a transaction is signed?",
+        "instruction": "Inspect a safe transaction preview or official product documentation. Do not sign or submit a transaction."
+      },
+      {
+        "id": "MM03",
+        "name": "Network management",
+        "question": "Can you find how to add or manage a network, and does the wallet explain the network details it requires?",
+        "instruction": "Inspect network settings. Do not add an unverified RPC endpoint."
+      }
+    ],
+    "Phantom": [
+      {
+        "id": "PH01",
+        "name": "Multichain support",
+        "question": "Can you identify the networks and account types available in Phantom?",
+        "instruction": "Inspect the network or account selector. Record the networks actually visible in your installed version."
+      },
+      {
+        "id": "PH02",
+        "name": "Spam asset handling",
+        "question": "Can you find how Phantom hides or reports an unwanted token or collectible?",
+        "instruction": "Use the official help guide or inspect the menu on a safe existing asset. Do not interact with unknown tokens or links."
+      },
+      {
+        "id": "PH03",
+        "name": "Transaction previews",
+        "question": "Does Phantom show a plain-language preview or warning before you approve a transaction?",
+        "instruction": "Inspect a safe preview or official product documentation. Never approve a real transaction for this test."
+      }
+    ],
+    "Rabby": [
+      {
+        "id": "RA01",
+        "name": "Transaction simulation",
+        "question": "Does Rabby simulate a transaction and show expected balance changes before signing?",
+        "instruction": "Inspect a safe transaction preview or official product documentation. Do not sign or submit a transaction."
+      },
+      {
+        "id": "RA02",
+        "name": "Risk warnings",
+        "question": "Can you find Rabby's risk warnings or security checks for websites and transactions?",
+        "instruction": "Inspect the wallet's security information and settings. Do not visit malicious websites to trigger warnings."
+      },
+      {
+        "id": "RA03",
+        "name": "Token approvals",
+        "question": "Can you find where token approvals or permissions can be reviewed and revoked?",
+        "instruction": "Inspect the wallet or its official documentation. Do not grant or revoke a real approval during this test."
+      }
+    ]
+  }
+}

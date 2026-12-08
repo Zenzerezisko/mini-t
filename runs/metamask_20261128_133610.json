@@ -1,0 +1,90 @@
+{
+  "rubric_version": "1.0.0",
+  "eligible": true,
+  "tester_id": "T1",
+  "wallet": "metamask",
+  "extension_version": "13.58.0",
+  "test_date": "2026-11-28T13:36:10",
+  "observations": {
+    "A01": {
+      "status": "yes",
+      "evidence": "It gives some sort of quiz to store the secret phrase"
+    },
+    "A02": {
+      "status": "yes",
+      "evidence": "It says in the settings"
+    },
+    "A03": {
+      "status": "yes",
+      "evidence": "It asks to store it separately"
+    },
+    "A04": {
+      "status": "yes",
+      "evidence": "It says"
+    },
+    "B01": {
+      "status": "no",
+      "evidence": "it doesnt show"
+    },
+    "B02": {
+      "status": "no",
+      "evidence": "It gives the options to select"
+    },
+    "B03": {
+      "status": "yes",
+      "evidence": "it does"
+    },
+    "B04": {
+      "status": "no",
+      "evidence": "it doesnt"
+    },
+    "B05": {
+      "status": "no",
+      "evidence": "no"
+    },
+    "B06": {
+      "status": "no",
+      "evidence": "it gives options"
+    },
+    "B07": {
+      "status": "yes",
+      "evidence": "it does sho"
+    },
+    "B08": {
+      "status": "yes",
+      "evidence": "it does"
+    },
+    "B09": {
+      "status": "yes",
+      "evidence": "eys"
+    },
+    "B10": {
+      "status": "yes",
+      "evidence": "it deos"
+    },
+    "B11": {
+      "status": "no",
+      "evidence": "it doesnt"
+    },
+    "B12": {
+      "status": "yes",
+      "evidence": "it does"
+    },
+    "E01": {
+      "status": "no",
+      "evidence": "no"
+    },
+    "E02": {
+      "status": "yes",
+      "evidence": "yes"
+    },
+    "E03": {
+      "status": "no",
+      "evidence": "no"
+    },
+    "E04": {
+      "status": "yes",
+      "evidence": "yes"
+    }
+  }
+}

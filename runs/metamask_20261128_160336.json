@@ -1,0 +1,104 @@
+{
+  "rubric_version": "3.0.0",
+  "session_id": "69fb80faea274bc09612f92e5bf09d98",
+  "eligible": true,
+  "tester_id": "1",
+  "wallet": "MetaMask",
+  "extension_version": "",
+  "browser": "",
+  "test_date": "2026-11-28T16:03:36",
+  "observations": {
+    "C01": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": ""
+    },
+    "C02": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": ""
+    },
+    "C03": {
+      "outcome": "rated",
+      "rating": 3,
+      "remark": ""
+    },
+    "C04": {
+      "outcome": "rated",
+      "rating": 2,
+      "remark": ""
+    },
+    "C05": {
+      "outcome": "rated",
+      "rating": 1,
+      "remark": ""
+    },
+    "C06": {
+      "outcome": "rated",
+      "rating": 4,
+      "remark": ""
+    },
+    "C07": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": ""
+    },
+    "C08": {
+      "outcome": "rated",
+      "rating": 3,
+      "remark": ""
+    },
+    "C09": {
+      "outcome": "rated",
+      "rating": 4,
+      "remark": ""
+    },
+    "C12": {
+      "outcome": "rated",
+      "rating": 2,
+      "remark": ""
+    },
+    "C13": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": ""
+    },
+    "C14": {
+      "outcome": "rated",
+      "rating": 4,
+      "remark": ""
+    },
+    "C15": {
+      "outcome": "rated",
+      "rating": 3,
+      "remark": ""
+    },
+    "C10": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": ""
+    },
+    "C11": {
+      "outcome": "rated",
+      "rating": 2,
+      "remark": ""
+    }
+  },
+  "wallet_specific_tests": {
+    "MM01": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": ""
+    },
+    "MM02": {
+      "outcome": "rated",
+      "rating": 2,
+      "remark": ""
+    },
+    "MM03": {
+      "outcome": "rated",
+      "rating": 5,
+      "remark": ""
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "rubric_version": "2.0.0",
+  "eligible": true,
+  "tester_id": "T1",
+  "wallet": "MetaMask",
+  "extension_version": "",
+  "browser": "Brave",
+  "test_date": "2026-11-28T13:58:56",
+  "observations": {
+    "C01": {
+      "status": "yes",
+      "evidence": "yes it does"
+    },
+    "C02": {
+      "status": "yes",
+      "evidence": "yes, it asks password to see the seedphrase"
+    },
+    "C03": {
+      "status": "yes",
+      "evidence": "it does"
+    },
+    "C04": {
+      "status": "yes",
+      "evidence": "it does"
+    },
+    "C05": {
+      "status": "yes",
+      "evidence": "it does"
+    },
+    "C06": {
+      "status": "yes",
+      "evidence": "yes"
+    },
+    "C07": {
+      "status": "yes",
+      "evidence": "yes"
+    },
+    "C08": {
+      "status": "yes",
+      "evidence": "yes it does"
+    },
+    "C09": {
+      "status": "yes",
+      "evidence": "yes"
+    },
+    "C10": {
+      "status": "yes",
+      "evidence": "yes"
+    }
+  },
+  "wallet_specific_tests": {
+    "MM01": {
+      "status": "yes",
+      "evidence": "yes"
+    },
+    "MM02": {
+      "status": "yes",
+      "evidence": "yes"
+    },
+    "MM03": {
+      "status": "yes",
+      "evidence": "yes"
+    }
+  }
+}
